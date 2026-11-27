@@ -1,0 +1,7 @@
+docs
+.wrangler
+README.md
+LICENSE
+wrangler.jsonc
+.gitignore
+.assetsignore

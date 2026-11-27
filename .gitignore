@@ -147,3 +147,6 @@ vite.config.ts.timestamp-*
 
 # Turbo Repo
 .turbo
+
+# Internal design docs and plans: never published (the site serves this folder)
+docs/
