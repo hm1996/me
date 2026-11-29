@@ -5,3 +5,5 @@ LICENSE
 wrangler.jsonc
 .gitignore
 .assetsignore
+.git
+.DS_Store
