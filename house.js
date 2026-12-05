@@ -71,4 +71,32 @@
     order(Object.keys(byId), load(s)).forEach(function (id, i) { slots[i].parentNode.replaceChild(byId[id], slots[i]); });
     Object.keys(byId).forEach(function (id) { record(s, id, 'v'); clicks(byId[id], id); });
   }
+
+  // Game pages: one "Also by Humar" card for another project. Visiting this page counts as interest in it.
+  var slot = document.getElementById('house');
+  if (slot) {
+    var self = slot.getAttribute('data-self');
+    record(s, self, 'c');
+    var id = pick(CATALOGUE.map(function (c) { return c.id; }), load(s), self, Math.random);
+    var item = CATALOGUE.filter(function (c) { return c.id === id; })[0];
+    if (item) {
+      var el = function (tag, text) { var e = document.createElement(tag); if (text) e.textContent = text; return e; };
+      var a = el('a');
+      a.className = 'house-card';
+      a.setAttribute('href', item.href);
+      if (/^https?:/.test(item.href)) { a.setAttribute('target', '_blank'); a.setAttribute('rel', 'noopener'); }
+      var img = el('img');
+      img.setAttribute('src', item.img);
+      img.setAttribute('alt', '');
+      var body = el('div');
+      body.appendChild(el('small', 'ALSO BY HUMAR'));
+      body.appendChild(el('b', item.title));
+      body.appendChild(el('span', item.pitch));
+      a.appendChild(img);
+      a.appendChild(body);
+      slot.appendChild(a);
+      record(s, item.id, 'v');
+      clicks(a, item.id);
+    }
+  }
 })();
