@@ -137,6 +137,7 @@ footer{padding:30px 0;color:#777e89;font:10px var(--mono)}
 .toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:#202b3b;border:1px solid var(--line);padding:10px 15px;color:var(--sand);font:11px var(--mono);transition:.25s;z-index:40}
 .toast.show{opacity:1;transform:translate(-50%,0)}
 .game{display:grid;grid-template-columns:300px 1fr;gap:48px;align-items:center;border:1px solid var(--line);background:linear-gradient(145deg,#1a2433,#151a24);padding:36px}
+#games article+article{margin-top:14px}
 .game-shot{position:relative;justify-self:center}
 .game-shot img{display:block;width:260px;height:auto;border:4px solid #10131b;box-shadow:10px 10px 0 rgba(72,29,42,.45);image-rendering:pixelated}
 .game-shot .icon{position:absolute;right:-18px;bottom:-18px;width:72px;height:72px;border:3px solid #10131b;border-radius:16px;box-shadow:4px 4px 0 #10131b}
@@ -240,8 +241,8 @@ footer{padding:30px 0;color:#777e89;font:10px var(--mono)}
  </div></section>
 
  <section class="section" id="games"><div class="wrap">
-  <div class="section-head"><div><div class="eyebrow">05 / EN CONSTRUCCIÓN</div><h2>Proyectos personales,<br><em style="color:var(--sand)">de principio a fin.</em></h2></div><p>Juegos de pixel art con partidas cortas (torres, un viaje por la ruta y una larga caminata), desarrollados de principio a fin: desde la lógica del juego hasta el pipeline de publicación en Android.</p></div>
-  <article class="game">
+  <div class="section-head"><div><div class="eyebrow">05 / EN CONSTRUCCIÓN</div><h2>Proyectos personales,<br><em style="color:var(--sand)">de principio a fin.</em></h2></div><p>Disfruto construir en muchos tipos de trabajo: juegos, apps web, hardware y machine learning, cada uno de principio a fin, desde la primera idea hasta producción.</p></div>
+  <article class="game" data-house="ptd">
    <div class="game-shot"><img src="/pixel-tower-defense/screenshot-battle.png" width="1080" height="2160" alt="Batalla en Pixel Tower Defense: las torres defienden un camino sinuoso y un castillo con 14 vidas protege la salida" loading="lazy"><img class="icon" src="/pixel-tower-defense/icon-512.png" width="512" height="512" alt="" loading="lazy"></div>
    <div>
     <div class="eyebrow">JUEGO PARA ANDROID</div>
@@ -250,13 +251,14 @@ footer{padding:30px 0;color:#777e89;font:10px var(--mono)}
     <div class="game-facts"><span>ANDROID</span><span>GRATIS · COMPRAS OPCIONALES</span><span>CONTIENE ANUNCIOS</span><span>MAYORES DE 13 AÑOS</span></div>
     <div class="tags"><span class="tag">TYPESCRIPT</span><span class="tag">PHASER</span><span class="tag">CAPACITOR</span><span class="tag">ADMOB</span><span class="tag">PLAY BILLING</span><span class="tag">PLAY GAMES</span><span class="tag">FIREBASE</span></div>
     <div class="game-actions">
+     <a class="button primary" href="https://play.google.com/store/apps/details?id=dev.humar.pixeltw&amp;referrer=utm_source%3Dhumar.dev%26utm_medium%3Dsite" target="_blank" rel="noopener">Descargar en Google Play ↗</a>
      <a class="button secondary" href="/pixel-tower-defense/privacy/">Política de privacidad</a>
      <a class="button secondary" href="mailto:support@humar.dev?subject=Pixel%20Tower%20Defense">Soporte ↗</a>
     </div>
-    <p class="soon-note">La versión para Android llegará pronto a Google Play.</p>
+    <p class="soon-note"><a href="https://pixel.humar.dev/" target="_blank" rel="noopener">Más juegos de Humar ↗</a></p>
    </div>
   </article>
-  <article class="game" style="margin-top:14px">
+  <article class="game" data-house="race">
    <div class="game-shot"><img src="/pixel-race/screenshot-play.png" width="1080" height="1920" alt="Pixel Race: una moto en una ruta patagónica con rocas, baches y monedas" loading="lazy"></div>
    <div>
     <div class="eyebrow">JUEGO PARA ANDROID</div>
@@ -272,7 +274,7 @@ footer{padding:30px 0;color:#777e89;font:10px var(--mono)}
     <p class="soon-note">La versión para Android llegará pronto a Google Play.</p>
    </div>
   </article>
-  <article class="game" style="margin-top:14px">
+  <article class="game" data-house="wayfarer">
    <div class="game-shot"><img src="/pixel-wayfarer/screenshot-battle.png" width="1080" height="1920" alt="Pixel Wayfarer: el viajero enfrenta a la horda en el camino" loading="lazy"><img class="icon" src="/pixel-wayfarer/icon-512.png" width="512" height="512" alt="" loading="lazy"></div>
    <div>
     <div class="eyebrow">JUEGO PARA ANDROID</div>
@@ -281,15 +283,47 @@ footer{padding:30px 0;color:#777e89;font:10px var(--mono)}
     <div class="game-facts"><span>ANDROID</span><span>GRATIS · COMPRAS OPCIONALES</span><span>CONTIENE ANUNCIOS</span><span>MAYORES DE 13 AÑOS</span></div>
     <div class="tags"><span class="tag">TYPESCRIPT</span><span class="tag">CANVAS 2D</span><span class="tag">CAPACITOR</span><span class="tag">ADMOB</span><span class="tag">PLAY BILLING</span><span class="tag">PLAY GAMES</span><span class="tag">FIREBASE</span></div>
     <div class="game-actions">
+     <a class="button primary" href="https://play.google.com/store/apps/details?id=dev.humar.pixelwayfarer&amp;referrer=utm_source%3Dhumar.dev%26utm_medium%3Dsite" target="_blank" rel="noopener">Descargar en Google Play ↗</a>
      <a class="button secondary" href="/pixel-wayfarer/">Página del juego</a>
      <a class="button secondary" href="/pixel-wayfarer/privacy/">Política de privacidad</a>
      <a class="button secondary" href="mailto:support@humar.dev?subject=Pixel%20Wayfarer">Soporte ↗</a>
     </div>
+    <p class="soon-note"><a href="https://pixel.humar.dev/" target="_blank" rel="noopener">Más juegos de Humar ↗</a></p>
+   </div>
+  </article>
+  <article class="game" data-house="arc">
+   <div class="game-shot"><img src="/pixel-arc/screenshot-play.png" width="1920" height="1080" alt="Pixel Arc: dos tanques frente a frente sobre colinas bajo un cielo azul, con la línea de tiro" loading="lazy"></div>
+   <div>
+    <div class="eyebrow">JUEGO PARA ANDROID</div>
+    <h3>Pixel Arc</h3>
+    <p>Un duelo de artillería por turnos en pixel art. Apunta con ángulo y potencia, lee el viento, abre cráteres en el terreno y supera a una CPU que falla como una persona. Partidas cortas en escenarios cada vez más difíciles, con bonus que desvían tu disparo.</p>
+    <div class="game-facts"><span>ANDROID</span><span>EN DESARROLLO</span></div>
+    <div class="tags"><span class="tag">TYPESCRIPT</span><span class="tag">CANVAS 2D</span><span class="tag">CAPACITOR</span></div>
+    <div class="game-actions">
+     <a class="button secondary" href="/pixel-arc/">Página del juego</a>
+     <a class="button secondary" href="mailto:support@humar.dev?subject=Pixel%20Arc">Soporte ↗</a>
+    </div>
     <p class="soon-note">La versión para Android llegará pronto a Google Play.</p>
    </div>
   </article>
-   <article class="project" style="margin-top:14px"><img src="/wifi-csi-sensing/admin.jpg" width="1432" height="812" alt="Panel de sensado WiFi CSI: seis sensores en un plano con una predicción de presencia en vivo de cuatro modelos" loading="lazy" style="display:block;width:100%;height:auto;margin-bottom:20px;border:1px solid var(--line)"><div class="num">HARDWARE + ML</div><h3>Sensado con WiFi (CSI)</h3><p>Seis placas ESP32-C6 leen cómo cambia la señal WiFi de la casa (información de estado del canal) y la envían a un servidor propio que las ubica en un plano, graba sesiones etiquetadas y ejecuta un modelo pequeño para detectar presencia y movimiento por habitación, sin cámaras.</p><small>ESP32 · ESP-IDF · PYTHON · FASTAPI · DOCKER · MACHINE LEARNING</small></article>
-   <article class="project" style="margin-top:14px"><img src="/tusritmos/home.jpg" width="1440" height="816" alt="Página de inicio de tusritmos.com: “Regala una canción hecha para esa persona”, con ocasiones como cumpleaños, aniversario y amor" loading="lazy" style="display:block;width:100%;height:auto;margin-bottom:20px;border:1px solid var(--line)"><div class="num">APLICACIÓN WEB · <a href="https://tusritmos.com" target="_blank" rel="noreferrer">TUSRITMOS.COM ↗</a></div><h3>Tus Ritmos</h3><p>Cuéntale tu idea y crea una canción personalizada con inteligencia artificial. Escucha una vista previa gratis y paga para desbloquear la canción completa. La letra la escribe un LLM, la música la produce Suno y los pagos van por Wompi.</p><small>NEXT.JS · CLOUDFLARE WORKERS · D1 · R2 · AUTH.JS · WOMPI · IA</small></article>
+  <article class="game" data-house="market">
+   <div class="game-shot"><img src="/pixel-market-journey/screenshot-market.png" width="1080" height="1920" alt="Pixel Market Journey: un supermercado isométrico en pixel art con secciones a la venta, estacionamiento y un auto" loading="lazy"></div>
+   <div>
+    <div class="eyebrow">JUEGO PARA ANDROID</div>
+    <h3>Pixel Market Journey</h3>
+    <p>Dirige un supermercado pixelado y conviértelo en una cadena. Abre nuevas secciones, contrata y asigna personal, mantén la caja en movimiento y mira cómo entran las monedas, y lleva el negocio de Pinewood a Harborview, Sun Mesa, Frostgate y Neon Bay.</p>
+    <div class="game-facts"><span>ANDROID</span><span>EN DESARROLLO</span></div>
+    <div class="tags"><span class="tag">TYPESCRIPT</span><span class="tag">PHASER</span><span class="tag">CAPACITOR</span></div>
+    <div class="game-actions">
+     <a class="button secondary" href="/pixel-market-journey/">Página del juego</a>
+     <a class="button secondary" href="mailto:support@humar.dev?subject=Pixel%20Market%20Journey">Soporte ↗</a>
+    </div>
+    <p class="soon-note">La versión para Android llegará pronto a Google Play.</p>
+   </div>
+  </article>
+   <article class="project" data-house="pixel"><img src="/pixel-creator.png" width="960" height="600" alt="Pixel Creator: el editor de pixel art en el navegador dibujando un cuadro de torre para Pixel Tower Defense, con el original del juego al lado y las herramientas lápiz, borrador y relleno" loading="lazy" style="display:block;width:100%;height:auto;margin-bottom:20px;border:1px solid var(--line)"><div class="num">APLICACIÓN WEB · <a href="https://pixel.humar.dev/" target="_blank" rel="noreferrer">PIXEL.HUMAR.DEV ↗</a></div><h3>Pixel Creator</h3><p>El centro de mis juegos de pixel art, en inglés, español y portugués. Los jugadores eligen un juego, dibujan su propio set en un editor en el navegador, lo previsualizan en un teléfono y lo envían. Los diseños aprobados reciben un código que cualquiera puede usar en el juego.</p><small>TYPESCRIPT · CLOUDFLARE WORKERS · DURABLE OBJECTS · SQLITE</small></article>
+   <article class="project"><img src="/wifi-csi-sensing/admin.jpg" width="1432" height="812" alt="Panel de sensado WiFi CSI: seis sensores en un plano con una predicción de presencia en vivo de cuatro modelos" loading="lazy" style="display:block;width:100%;height:auto;margin-bottom:20px;border:1px solid var(--line)"><div class="num">HARDWARE + ML</div><h3>Sensado con WiFi (CSI)</h3><p>Seis placas ESP32-C6 leen cómo cambia la señal WiFi de la casa (información de estado del canal) y la envían a un servidor propio que las ubica en un plano, graba sesiones etiquetadas y ejecuta un modelo pequeño para detectar presencia y movimiento por habitación, sin cámaras.</p><small>ESP32 · ESP-IDF · PYTHON · FASTAPI · DOCKER · MACHINE LEARNING</small></article>
+   <article class="project" data-house="tusritmos"><img src="/tusritmos/home.jpg" width="1440" height="816" alt="Página de inicio de tusritmos.com: “Regala una canción hecha para esa persona”, con ocasiones como cumpleaños, aniversario y amor" loading="lazy" style="display:block;width:100%;height:auto;margin-bottom:20px;border:1px solid var(--line)"><div class="num">APLICACIÓN WEB · <a href="https://tusritmos.com" target="_blank" rel="noreferrer">TUSRITMOS.COM ↗</a></div><h3>Tus Ritmos</h3><p>Cuéntale tu idea y crea una canción personalizada con inteligencia artificial. Escucha una vista previa gratis y paga para desbloquear la canción completa. La letra la escribe un LLM, la música la produce Suno y los pagos van por Wompi.</p><small>NEXT.JS · CLOUDFLARE WORKERS · D1 · R2 · AUTH.JS · WOMPI · IA</small></article>
  </div></section>
 
  <section class="section" id="interests"><div class="wrap">
@@ -336,5 +370,6 @@ menuBtn.addEventListener('click',()=>{const open=menu.classList.toggle('open');m
 menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{menu.classList.remove('open');menuBtn.setAttribute('aria-expanded','false')}));
 document.getElementById('year').textContent=new Date().getFullYear();
 </script>
+<script src="/house.js" defer></script>
 </body>
 </html>
