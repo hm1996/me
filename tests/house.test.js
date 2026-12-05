@@ -35,3 +35,13 @@ test('order sorts by score, stable on ties', () => {
   assert.deepEqual(order(['ptd', 'tusritmos'], {}), ['ptd', 'tusritmos']);
   assert.deepEqual(order(['ptd', 'tusritmos'], { tusritmos: { v: 0, c: 2 } }), ['tusritmos', 'ptd']);
 });
+test('creator page is in the catalogue', () =>
+  assert.equal(CATALOGUE.find((c) => c.id === 'play')?.href, 'https://play.google.com/store/apps/developer?id=humardev'));
+test('live games link to Google Play with a humar.dev referrer', () => {
+  for (const [id, pkg] of [['ptd', 'dev.humar.pixeltw'], ['wayfarer', 'dev.humar.pixelwayfarer']]) {
+    const u = new URL(CATALOGUE.find((c) => c.id === id).href);
+    assert.equal(u.origin + u.pathname, 'https://play.google.com/store/apps/details');
+    assert.equal(u.searchParams.get('id'), pkg);
+    assert.match(u.searchParams.get('referrer'), /utm_source=humar\.dev/);
+  }
+});
