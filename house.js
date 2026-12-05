@@ -50,4 +50,25 @@
 
   var api = { KEY: KEY, CATALOGUE: CATALOGUE, score: score, load: load, record: record, pick: pick, order: order };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
+  if (typeof document === 'undefined') return;
+
+  var store = null;
+  try { store = window.localStorage; } catch (_) { /* blocked */ }
+  var mem = { getItem: function () { return null; }, setItem: function () {} };
+  var s = store || mem;
+  function clicks(el, id) {
+    var hit = function () { record(s, id, 'c'); };
+    el.addEventListener('click', hit);
+    el.addEventListener('auxclick', hit);
+  }
+
+  // Home: same cards, same slots, best-scoring first. Untagged cards stay put.
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#games [data-house]'));
+  if (cards.length) {
+    var byId = {};
+    cards.forEach(function (el) { byId[el.getAttribute('data-house')] = el; });
+    var slots = cards.map(function (el) { var m = document.createComment(''); el.parentNode.insertBefore(m, el); return m; });
+    order(Object.keys(byId), load(s)).forEach(function (id, i) { slots[i].parentNode.replaceChild(byId[id], slots[i]); });
+    Object.keys(byId).forEach(function (id) { record(s, id, 'v'); clicks(byId[id], id); });
+  }
 })();
