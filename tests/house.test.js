@@ -45,3 +45,10 @@ test('live games link to Google Play with a humar.dev referrer', () => {
     assert.match(u.searchParams.get('referrer'), /utm_source=humar\.dev/);
   }
 });
+test('every home card and game page id is in the catalogue', () => {
+  const fs = require('node:fs');
+  const ids = new Set(CATALOGUE.map((c) => c.id));
+  for (const f of ['index.html', 'es/index.html', 'pixel-tower-defense/index.html', 'pixel-wayfarer/index.html', 'pixel-race/index.html', 'pixel-arc/index.html', 'pixel-market-journey/index.html'])
+    for (const [, id] of fs.readFileSync(require('node:path').join(__dirname, '..', f), 'utf8').matchAll(/data-(?:house|self)="([^"]+)"/g))
+      assert.ok(ids.has(id), `${f}: ${id}`);
+});
