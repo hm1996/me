@@ -7,7 +7,7 @@
     { id: 'race', title: 'Pixel Race', pitch: 'Ride from the end of Patagonia to Alaska: dodge, collect coins and build your motorcycle road by road.', img: '/pixel-race/screenshot-play.png', href: '/pixel-race/' },
     { id: 'arc', title: 'Pixel Arc', pitch: 'A turn-based pixel artillery duel: read the wind, blow craters and outshoot the CPU.', img: '/pixel-arc/screenshot-play.png', href: '/pixel-arc/' },
     { id: 'market', title: 'Pixel Market Journey', pitch: 'Run a pixel supermarket and grow it into a chain across five cities.', img: '/pixel-market-journey/screenshot-market.png', href: '/pixel-market-journey/' },
-    { id: 'play', title: 'More games on Google Play', pitch: 'Every Humar game in one place: install, rate and follow what comes next.', img: '/humardev-avatar.png', href: 'https://play.google.com/store/apps/developer?id=humardev' },
+    { id: 'pixel', title: 'Pixel games by humar.dev', pitch: 'Play free on Android. Draw a look, share its code, see it in the game.', img: '/humardev-avatar.png', href: 'https://pixel.humar.dev/' },
     { id: 'tusritmos', title: 'tusritmos', pitch: 'Gift a song made for that person.', img: '/tusritmos/home.jpg', href: 'https://tusritmos.com' },
   ];
 

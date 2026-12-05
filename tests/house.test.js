@@ -35,8 +35,13 @@ test('order sorts by score, stable on ties', () => {
   assert.deepEqual(order(['ptd', 'tusritmos'], {}), ['ptd', 'tusritmos']);
   assert.deepEqual(order(['ptd', 'tusritmos'], { tusritmos: { v: 0, c: 2 } }), ['tusritmos', 'ptd']);
 });
-test('creator page is in the catalogue', () =>
-  assert.equal(CATALOGUE.find((c) => c.id === 'play')?.href, 'https://play.google.com/store/apps/developer?id=humardev'));
+test('creator page is pixel.humar.dev', () =>
+  assert.equal(CATALOGUE.find((c) => c.id === 'pixel')?.href, 'https://pixel.humar.dev/'));
+test('no page links to the Play developer page any more', () => {
+  const fs = require('node:fs'), path = require('node:path');
+  for (const f of ['index.html', 'es/index.html', 'house.js', 'pixel-tower-defense/index.html', 'pixel-wayfarer/index.html', 'pixel-race/index.html', 'pixel-arc/index.html', 'pixel-market-journey/index.html'])
+    assert.doesNotMatch(fs.readFileSync(path.join(__dirname, '..', f), 'utf8'), /apps\/developer\?id=/, f);
+});
 test('live games link to Google Play with a humar.dev referrer', () => {
   for (const [id, pkg] of [['ptd', 'dev.humar.pixeltw'], ['wayfarer', 'dev.humar.pixelwayfarer']]) {
     const u = new URL(CATALOGUE.find((c) => c.id === id).href);
